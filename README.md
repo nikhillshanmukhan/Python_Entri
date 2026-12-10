@@ -22,9 +22,9 @@ The repository contains eight notebooks:
 ## Requirements
 - Python 3
 - Jupyter Notebook or JupyterLab
-- NumPy and Matplotlib for the notebooks that use them
+- NumPy and Matplotlib for notebooks that use them
 
-Install the commonly used packages:
+Install commonly used packages:
 
 ```bash
 python -m pip install notebook numpy matplotlib
